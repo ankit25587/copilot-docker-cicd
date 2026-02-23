@@ -1,10 +1,14 @@
 # github actions workflow to build and 
 # push docker image on push to main
 name: Build and Push Docker Image
+
+# add triiger manually to run the workflow
+
 on:
   push:
     branches:
       - main
+  workflow_dispatch:
 jobs:
   build-and-push:
     runs-on: ubuntu-latest
